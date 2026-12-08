@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this artifact or codebase in your research, please cite the accompanying ICIC 2026 paper."
+title: "Capacity-Aware Task Assignment for Reliability-Aware Multi-User Mobile Edge Computing"
+type: software
+authors:
+  - family-names: Xia
+    given-names: Sihan
+    affiliation: "Wuhan University of Science and Technology"
+  - family-names: Liu
+    given-names: Yijun
+    affiliation: "Wuhan University of Science and Technology"
+  - family-names: Wu
+    given-names: Jing
+    email: wujingecs@wust.edu.cn
+    affiliation: "Wuhan University of Science and Technology"
+  - family-names: Hu
+    given-names: Wei
+    affiliation: "Wuhan University of Science and Technology"
+repository-code: "https://github.com/Liberation1949/CARA-MEC"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - mobile edge computing
+  - task offloading
+  - task assignment
+  - reliability-aware scheduling
+  - load balancing
+  - resource allocation
+preferred-citation:
+  type: conference-paper
+  title: "Capacity-Aware Task Assignment for Reliability-Aware Multi-User Mobile Edge Computing"
+  authors:
+    - family-names: Xia
+      given-names: Sihan
+    - family-names: Liu
+      given-names: Yijun
+    - family-names: Wu
+      given-names: Jing
+    - family-names: Hu
+      given-names: Wei
+  collection-title: "International Conference on Intelligent Computing (ICIC 2026)"
+  year: 2026

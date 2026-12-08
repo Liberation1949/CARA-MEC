@@ -1,0 +1,4 @@
+mask_source,avg_imbalance_reduction_percent,cara_win_rate
+Baseline-RR,91.22282911403929,1
+Baseline-CARA,93.0310045888515,1
+overall,92.1269168514454,1
